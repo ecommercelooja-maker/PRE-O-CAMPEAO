@@ -23,3 +23,9 @@ Fantasia: ARCO CONSULTORIA · CNPJ: 19.983.756/0001-26
 ## Google Tag Manager
 
 A tag do GTM (`GTM-KF6VWXPF`) está no `<head>` de [`index.html`](index.html).
+
+## Botão do WhatsApp
+
+Botão flutuante (canto inferior direito) em [`index.html`](index.html), com
+`id="botao-whatsapp"`, que abre o grupo:
+https://chat.whatsapp.com/Fwh1e2m4LwO9waOGjI6y4v
